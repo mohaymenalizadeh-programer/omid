@@ -1,0 +1,135 @@
+.Menobarrr {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+align-items: center;
+  padding: 10px 0;
+}
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 40px; 
+}
+.navv {
+  display: flex;
+  gap: 25px;
+ 
+}
+.navv a {
+  text-decoration: none;
+  color: rgb(153 153 153);
+  font-weight: 500;
+}
+.navv a:hover {
+  color: #70f9a8; 
+}
+.nnnnnnn{
+  
+  margin-left: 40px;
+  font-size: 1px;
+}
+
+.imglll{
+  width: 204px;
+  height: 69px;
+}
+.mmm{
+  margin-left: 279px;
+  font-size: 1px;
+}
+.mmmmm{
+  font-size: 1px;
+}
+.butttom{
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  width: 150px;
+  height: 47px;
+  border-radius: 12px;
+  font-size: 14px;
+  color: #fff;
+  border: none;          
+  outline: none;  
+      padding: 11px;
+    padding-left: 28px;
+}
+.butttom2222{
+  background: #70f9a8;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  width: 150px;
+  height: 47px;
+  border-radius: 12px;
+  font-size: 14px;
+  color: #000000;
+  border: none;
+  outline: none;
+  padding: 11px;
+  padding-left: 48px;
+}
+.imglogo {
+  width: 24px;
+  height: 31px;
+  margin-left: -34px;
+  animation: fadeInOut 2s infinite ease-in-out;
+}
+
+@keyframes fadeInOut {
+  0% {
+    opacity: 1; 
+  }
+  50% {
+    opacity: 0; 
+  }
+  100% {
+    opacity: 1; 
+  }
+}
+.hrrr {
+  border: none;               
+  height: 1px;                 
+  background-color: rgb(255, 255, 255);
+  width: 100%;                
+  margin: 3px 0;             
+}
+
+
+  .textlogo{
+    color: #ffffff;
+  }
+
+
+  .menu-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    position: relative;
+    right: 0;
+    margin: 0 auto;
+    
+  }
+
+  .menu-svg {
+    width: 30px;
+    height: 30px;
+    fill: white;
+    transition: transform 0.2s ease;
+  }
+  
+
+  
+  
+
+  @media (max-width: 412px) {
+    .menu-icon {
+      
+     margin-left: -90px;
+    }
+  
+   
+  }
+  
+
+

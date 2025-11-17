@@ -1,0 +1,238 @@
+body{
+    text-align: center;
+    font-family: "Proxima Nova", "Avenir Next", sans-serif;
+    background-color: black;
+}
+
+
+.Webhomepagetexts {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    text-align: center;
+   
+    background-color: #000000; 
+    padding: 0 20px;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+  
+  .Webhomepagetexts-nnn {
+    position: relative;
+    font-size: 100px;
+    font-weight: 600;
+    margin: 10px 0;
+    line-height: 1.2;
+    color: rgb(114, 114, 114);
+    background: linear-gradient(90deg, #70f9a8, #ffffff, #70f9a8);
+    background-size: 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 4s linear infinite, fadeInUp 1s ease forwards;
+    opacity: 0;
+  }
+  
+  /* ✨ انیمیشن درخشش */
+  @keyframes shine {
+    0% {
+      background-position: 200% center;
+    }
+    100% {
+      background-position: -200% center;
+    }
+  }
+  
+
+  @keyframes fadeInUp {
+    0% {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .Webhomepagetexts-nnn:nth-child(1) {
+    animation-delay: 0.3s, 0s;
+  }
+  .Webhomepagetexts-nnn:nth-child(2) {
+    animation-delay: 0.6s, 0.3s;
+  }
+  .Webhomepagetexts-nnn:nth-child(3) {
+    animation-delay: 0.9s, 0.6s;
+  }
+  
+  .Webhomepagetexts-nnn {
+    position: relative;
+    font-size: 100px; /* اندازه اصلی */
+    font-weight: 600;
+    margin: 10px 0;
+    line-height: 1.2;
+
+}
+
+
+
+
+@media (max-width: 1024px) {
+    .Webhomepagetexts-nnn {
+      font-size: 80px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .Webhomepagetexts-nnn {
+      font-size: 65px;
+    }
+    .asarangosht, .setareh {
+      width: 100px; 
+      height: auto;
+    }
+}
+
+
+@media (max-width: 431px) {
+    .Webhomepagetexts-nnn {
+      font-size: 40px;
+      margin: 7px 0;
+      margin-left: 89px;
+
+    }
+
+    .asarangosht, .setareh {
+      width: 50px; 
+      height: auto;
+    }
+
+    .Webhomepagetexts-nnn img {
+        margin: 0 5px; 
+    }
+}
+  
+  .asarangosht{
+    width: 130px;
+    height: 158px;
+  }
+  .setareh {
+    width: 130px;
+    height: 158px;
+    transform-style: preserve-3d;
+    animation: simpleRotate 4s linear infinite;
+}
+
+@keyframes simpleRotate {
+    0% {
+        transform: rotateY(0deg);
+    }
+    50% {
+        transform: rotateY(200deg);
+    }
+    100% {
+        transform: rotateY(0deg);
+    }
+}
+
+.buttomcenter {
+  width: 130px;
+  height: 41px;
+  border: solid 1px transparent; 
+  color: #c9c9c9;
+  background-color: black;
+  border-radius: 10px;
+  font-size: 13px;
+  position: relative; 
+  overflow: hidden; 
+  z-index: 1; 
+
+
+  box-shadow: 0 0 5px 0 rgb(108, 155, 135);
+  animation: growShadow 6s infinite alternate ease-in-out;
+}
+
+
+@keyframes growShadow {
+  from {
+    box-shadow: 0 0 5px 0 rgb(108, 155, 135); 
+  }
+  to {
+    box-shadow: 0 0 20px 10px rgb(25, 141, 93); 
+  }
+}
+
+
+.buttomcenter::before {
+  content: '';
+  position: absolute;
+  top: -2px; 
+  left: -2px; 
+  right: -2px; 
+  bottom: -2px; 
+  border-radius: 12px; 
+  padding: 2px; 
+  background: linear-gradient(45deg,
+                              #000000,
+                              #000000, 
+                              #00775d70, 
+                              rgb(0, 0, 0)); 
+  background-size: 300% 300%; 
+  animation: rotateBorder 4s linear infinite;
+  z-index: -1; 
+}
+
+
+@keyframes rotateBorder {
+  0% {
+    background-position: 0% 50%; 
+  }
+  100% {
+    background-position: 100% 50%;
+  }
+}
+
+
+
+.backgroundglass{
+  width: 200px;
+  height: 50px;
+  background-color: rgba(255, 255, 255, 0.2); 
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  border-radius: 10px;
+}
+
+.myimg{
+  width: 100px;
+  height: 50px;
+}
+
+
+.center-container {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+@media (max-width: 431px) {
+  .center-container  {
+   
+   
+    margin-left: 89px;
+
+  }
+}
+
+
+@media (max-width: 431px) {
+  .buttomcenter  {
+   
+   
+    margin-left: 89px;
+
+  }
+}
