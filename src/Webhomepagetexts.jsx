@@ -5,10 +5,12 @@ import './Webhomepagetexts.css';
 import { Helmet } from "react-helmet";
 
 function Webhomepagetexts() {
-  useEffect(() => {
+   useEffect(() => {
     AOS.init({
-      duration: 1000, 
+     duration: 1000, 
     });
+   
+   
     AOS.refresh();
   }, []);
 
@@ -30,17 +32,17 @@ function Webhomepagetexts() {
 <br />
 <br />
 
-
-
-
-
       </div>
      
       <div class="center-container">
+
     <p>We help you map the skills you need. track the skills you </p>
     <p>have. and close your gaps to thrive in a GenAI world.</p>
+
 </div>
+
 <br />
+
 <button className='buttomcenter'>Join The Commurity</button>
     </div>
   );
